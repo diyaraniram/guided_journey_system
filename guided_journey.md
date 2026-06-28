@@ -357,15 +357,7 @@ K --> L
 L --> M
 M --> N
 
-classDef green fill:#90EE90
-classDef blue fill:#ADD8E6
-classDef orange fill:#FFD580
-classDef purple fill:#D8BFD8
 
-class A,N green
-class B,C,D blue
-class E,F orange
-class G,H,I,J,K,L,M purple
 ```
 
 Each stage represents an independent workflow state and is completed only after receiving the required events or API responses from downstream services.
